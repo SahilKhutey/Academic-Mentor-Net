@@ -1,0 +1,14 @@
+fastapi[all]
+sqlmodel
+psycopg2-binary
+pgvector
+python-jose[cryptography]
+passlib[bcrypt]
+python-multipart
+sentence-transformers
+numpy
+pandas
+python-dotenv
+alembic
+pytest
+httpx
